@@ -1,0 +1,29 @@
+ body {
+      background: linear-gradient(135deg, #111, #0f0e0e);
+      color: #ff0000;
+      font-family: monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+    #clock {
+      font-size: 5rem;
+      letter-spacing: 5px;
+      text-shadow: 0 0 5px #ff0000;
+    }
+    #date {
+      margin-top: 10px;
+      font-size: 1.5rem;
+      color: #f40404;
+    }
+    
+    .seven{
+       color: aliceblue;
+      display:flex ;
+      justify-content: space-between;
+    }
+    .day{
+      color: #f40404;
+    }
